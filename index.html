@@ -291,25 +291,54 @@
           Email: <a href="mailto:eraemuha@eramuha.com">eraemuha@eramuha.com</a>
         </div>
 
-        <!-- 
+        <!-- Form 
         <p>
           Send me a message:
         </p>
-        <form action="" target="_blank">
+        <form method="post" action="mailto:eraemuha@eramuha.com" target="_blank">
           <div class="w3-grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px">
             <input class="w3-input w3-border" type="text" placeholder="Name" required name="Name">
             <input class="w3-input w3-border" type="email" placeholder="Email" required name="Email">
+            <label>Birthday:</label>
+            <br>
+            <input class="w3-input w3-border" type="date" placeholder="Birthday" required name="Birthday">
+            <br>
+            <label>Gender:</label>
+            <br>
+            <input class="w3-input w3-border" type="radio" name="Gender" value="Male"> Male
+            <input class="w3-input w3-border" type="radio" name="Gender" value="Female"> Female
+            <input class="w3-input w3-border" type="radio" name="Gender" value="Other"> Other
+            <br>
+            <label>Contact Reason:</label>
+            <br>
+            <input class="w3-input w3-border" type="checkbox" name="Contact Reason" value="Business"> Business
+            <input class="w3-input w3-border" type="checkbox" name="Contact Reason" value="Personal"> Personal
+            <input class="w3-input w3-border" type="checkbox" name="Contact Reason" value="Other"> Other
+            <br>
+            <label>Contact Preference:</label>
+            <br>
+            <select name="Contact Preference" id="Contact Preference">
+              <option value="Email">Email</option>
+              <option value="Phone">Phone</option>
+              <option value="WhatsApp">WhatsApp</option>
+              <option value="Telegram">Telegram</option>
+              <option value="Skype">Skype</option>
+              <option value="Other">Other</option>
+            </select>
           </div>
           <br>
           <p>
             <input class="w3-input w3-border" type="text" placeholder="Message" required name="Message">
           </p>
-          <button class="w3-button w3-black w3-right" type="submit">
-            <i class="fa fa-paper-plane"></i> SEND MESSAGE
-          </button>
-        </form>
-        -->
-
+          <div class="w3-grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px">
+            <button class="w3-button w3-black w3-right" type="submit" value="Send">
+              <i class="fa fa-paper-plane"></i> SEND MESSAGE
+            </button>
+            <button class="w3-button w3-black w3-right" type="reset" value="Reset">
+              <i class="fa fa-eraser"></i> CLEAR
+            </button>
+          </div>
+        </form> -->
       </div>
     </div>
   </section>
